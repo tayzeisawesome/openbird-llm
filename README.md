@@ -2,7 +2,7 @@
 
 **We put "Open" in OpenBird because our training code is actually on GitHub.**
 
-OpenBird is the open-source small-model training framework from **AIBuiltAI**—built so anyone with a consumer GPU (tested on a single **6 GB NVIDIA RTX 3050**) can train, distill, and run their own language models from scratch without paying \$20/month subscriptions or renting a data center.
+OpenBird is the open-source small-model training framework from **AIBuiltAI**—built so anyone with a consumer GPU (tested on a single **6 GB NVIDIA RTX 3050**) can train, distill, and run their own language models from scratch without paying $20/month subscriptions or renting a data center.
 
 ---
 
@@ -14,8 +14,7 @@ Instead of one bloated model pretending to do everything, we train small, purpos
 | :--- | :--- | :--- | :--- |
 | **OpenBird** | Framework | PyTorch training pipeline (`babybird.py`) & synthetic distillation scripts | **Public (MIT License)** |
 | **BabyBird** | ~102M | GPT-2 style conversational assistant (`n_embd=640`, `n_layer=12`, `n_head=10`) | Proprietary weights |
-| **Poet** | ~102M | Narrative storytelling model trained purely on short-form fiction | Proprietary weights |
-| **BigBird Code** | ~500M | VM-sandboxed coding model that modified its own training script | Proprietary weights |
+| **Poet** | ~20M | Narrative storytelling model trained purely on short-form fiction | Proprietary weights |
 
 ---
 
@@ -52,4 +51,4 @@ python babybird.py
 ## License & What's Included
 
 * **Open-Source (`MIT License`):** The `babybird.py` training pipeline, curriculum logic, and documentation in this repository are free to fork, modify, and run on your own hardware forever.
-* **Proprietary:** AIBuiltAI branding, logos, curated training datasets (`chat_data.jsonl`), and trained model weights (`babybird-102m/`, `poet/`, `bigbird-code/`) are excluded from this repository.
+* **Proprietary:** AIBuiltAI branding, logos, curated training datasets (`chat_data.jsonl`), and trained model weights (`babybird-102m/`, `poet/`) are excluded from this repository.
