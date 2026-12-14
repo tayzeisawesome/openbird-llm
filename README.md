@@ -31,7 +31,7 @@ Instead of one bloated model pretending to do everything, we train small, purpos
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com
+git clone https://github.com/tayzeisawesome/openbird-llm.git
 cd openbird-llm
 ```
 
