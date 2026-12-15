@@ -51,3 +51,13 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+__pycache__/
+*.pyc
+*.jsonl
+tokenizer_corpus.txt
+babybird-tokenizer/
+babybird-pretrain/
+babybird-chat/
+babybird-best/
+babybird-102m*/
+
