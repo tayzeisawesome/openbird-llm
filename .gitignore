@@ -1,56 +1,3 @@
-# Proprietary Datasets & Logs
-chat_data.jsonl
-*.jsonl
-*.csv
-*.tsv
-buffer/
-curated_data/
-
-# Trained Model Weights & Checkpoints
-babybird-102m/
-bigbird-code/
-poet/
-checkpoints/
-models/
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.gguf
-*.onnx
-tokenizer.json
-vocab.json
-merges.txt
-
-# Runtime Flags & Local Configs
-shutdown.flag
-*.flag
-.env
-.env.local
-secrets.json
-
-# Python & PyTorch Cache
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-venv/
-env/
-.venv/
-*.egg-info/
-dist/
-build/
-.pytest_cache/
-runs/
-wandb/
-
-# OS & Editor Files
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
 __pycache__/
 *.pyc
 *.jsonl
@@ -60,4 +7,3 @@ babybird-pretrain/
 babybird-chat/
 babybird-best/
 babybird-102m*/
-
